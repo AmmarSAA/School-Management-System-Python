@@ -1,0 +1,5 @@
+PyQt5
+pymongo
+pyqt5-tools   # For Qt Designer (if you use it)
+mongoengine         # Optional ORM-like wrapper for MongoDB
+python-dotenv         # If you use .env files for config
